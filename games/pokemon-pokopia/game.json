@@ -10,7 +10,7 @@
    "engine": {
     "kind": "pokopia-native",
     "repo": "https://github.com/azmasm/pokopia-native",
-    "commit": "028deee1a825241db5b480e32b8429c7da44d29b"
+    "commit": "8cd7095f5d90d1a770d0461c78f0315921a96a91"
    },
    "shader_list": "shader_list.tsv",
    "about": "xFractals' Pokopia builder, from the copy kept at azmasm/pokopia-native (its original repository is gone): builds only the ~3,800 shaders the game needs (about an hour), takes update v327680 or 2.0.1.",
